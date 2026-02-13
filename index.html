@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 110px 0;
+        }
+
+        .hero img {
+            width: 200px;
+            border-radius: 50%;
+            border: 5px solid #fff;
+        }
+
+        .section-title {
+            font-weight: 700;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background: #111;
+            color: #aaa;
+        }
+        /*about*/
+        #about {
+  padding: 70px 12%;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.about-box {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.about-box h2 {
+  font-size: 34px;
+  color: #4f46e5;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-box p {
+  font-size: 16.5px;
+  color: #333;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+/*certificate*/
+
+#certifications {
+  padding: 70px 10%;
+  background-color: #74abe2;
+}
+
+#certifications h2 {
+  text-align: center;
+  font-size: 34px;
+  color: #4f46e5;
+  margin-bottom: 40px;
+}
+
+.cert-container {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cert-card {
+  background: #f1f4f7;
+  width: 300px;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-8px);
+}
+
+.cert-card h3 {
+  color: #111827;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.cert-card p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.cert-card a {
+  text-decoration: none;
+  color: white;
+  background-color: #4f46e5;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.cert-card a:hover {
+  background-color: #3730a3;
+}
+/*education section*/
+#education {
+  padding: 70px 10%;
+  background-color: #86b6e6;
+}
+
+#education h2 {
+  text-align: center;
+  font-size: 34px;
+  color: #4f46e5;
+  margin-bottom: 40px;
+}
+
+.edu-container {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.edu-card {
+  background: #ffffff;
+  width: 300px;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.edu-card:hover {
+  transform: translateY(-8px);
+}
+
+.edu-card h3 {
+  color: #111827;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.edu-card p {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+/*project*/
+#projects {
+  padding: 70px 10%;
+  background: #64e4c0;
+}
+
+#projects h2 {
+  text-align: center;
+  font-size: 34px;
+  color: #4f46e5;
+  margin-bottom: 40px;
+}
+
+.project-container {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.project-card {
+  background: #ffffff;
+  width: 300px;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-card h3 {
+  font-size: 20px;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 18px;
+}
+
+.project-links a {
+  text-decoration: none;
+  background: #4f46e5;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+.project-links a:hover {
+  background: #3730a3;
+}
+
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">MyPortfolio</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#certifications">Certificates</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero text-center" id="home">
+    <div class="container">
+        <img src="vanshu.jpg" alt="Profile">
+        <h1 class="mt-4">Vanshika gaikwad</h1>
+        <p class="lead">Web Developer | Engineering Student</p>
+        <a href="#projects" class="btn btn-light mt-3">View Projects</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-box">
+    <h2>About Me</h2>
+
+    <p>
+      I am a Computer Engineering student with a strong interest in software
+      development and emerging technologies. I enjoy learning new concepts,
+      solving problems, and building practical projects.
+    </p>
+
+    <p>
+     I am continuously working on improving my skills and
+      gaining real-world experience through projects and certifications.
+    </p>
+
+    <p>
+      My goal is to become a skilled software engineer and contribute to
+      innovative and impactful technology solutions.
+    </p>
+  </div>
+</section>
+
+
+<!-- CERTIFICATES (CENTERED) -->
+<section id="certifications">
+  <h2>Certifications</h2>
+
+  <div class="cert-container">
+
+    <!-- Certificate 1 -->
+    <div class="cert-card">
+      <h3>Create Tech Competition </h3>
+      <p>Creating a new idea and thoughts.</p>
+      <a href="vanshi11.jpeg" target="_blank">View Certificate</a>
+    </div>
+
+    <!-- Certificate 2 -->
+    <div class="cert-card">
+      <h3>Debugging Certificate</h3>
+      <p>Finding errors from C/C++.</p>
+      <a href="vanshu22.jpeg" target="_blank">View Certificate</a>
+    </div>
+
+    <!-- Certificate 3 -->
+    <div class="cert-card">
+      <h3>Future Interns Internship</h3>
+      <p>Full stack web development.</p>
+      <a href="vanshi33.jpeg" target="_blank">View Certificate</a>
+    </div>
+
+  </div>
+</section>
+
+
+     
+
+<!-- PROJECTS (CENTERED) -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project-container">
+
+    <!-- Project 1 -->
+    <div class="project-card">
+      <h3>Basic website 1</h3>
+      <p>
+        A website using HTML, CSS containing detail about frontend and backend development.
+      </p>
+      <div class="project-links">
+        <a href="https://vanshika5813.github.io/my-first-repo-fswd/" target="_blank">View Project</a>
+        <a href="https://vanshika5813.github.io/my-first-repo-fswd/" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <h3>Basic website 2</h3>
+      <p>
+        Personal website showcasing the basic use of css and html .
+      </p>
+      <div class="project-links">
+        <a href="https://murlidharnandankar1977-debug.github.io/my-first-repo-fswd/" target="_blank">View Project</a>
+        <a href="https://murlidharnandankar1977-debug.github.io/my-first-repo-fswd/" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+      <h3>Basic website 3</h3>
+      <p>
+     A website using HTML, CSS containing detail about frontend and backend development..
+      </p>
+      <div class="project-links">
+        <a href= "https://prernatandan60-coder.github.io/FSWD1/" target="_blank">View Project</a>
+        <a href= "https://prernatandan60-coder.github.io/FSWD1/" target="_blank">GitHub</a>
+      </div>
+    </div>
+    <!-- Project 4 -->
+    <div class="project-card">
+      <h3>Basic website 4</h3>
+      <p>
+       A website using HTML, CSS containing detail about frontend and backend development and apply section.
+      </p>
+      <div class="project-links">
+        <a href="https://vedika-2006-del.github.io/FSWDV/" target="_blank">View Project</a>
+        <a href="https://vedika-2006-del.github.io/FSWDV/" target="_blank">GitHub</a>
+      </div>
+    </div>
+  
+
+<!-- Project 5 -->
+    <div class="project-card">
+      <h3>Basic website 5</h3>
+      <p>
+    A website using HTML, CSS containing detail about frontend and backend development..
+      </p>
+      <div class="project-links">
+        <a href="https://ajayrathod2012.github.io/first-project/" target="_blank">View Project</a>
+        <a href="https://ajayrathod2012.github.io/first-project/" target="_blank">GitHub</a>
+      </div>
+    </div>
+    </section>
+
+
+<!--edcation section-->
+<section id="education">
+  <h2>Education</h2>
+
+  <div class="edu-container">
+
+    <div class="edu-card">
+      <h3>10th Standard</h3>
+      <p><strong>School:</strong> Vivekanand Public School</p>
+      <p><strong>Percentage:</strong> 76.80%</p>
+    </div>
+
+    <div class="edu-card">
+      <h3>12th Standard</h3>
+      <p><strong>College:</strong> Vidharbha Buniyadi</p>
+      <p><strong>Percentage:</strong> 59.17%</p>
+    </div>
+
+    <div class="edu-card">
+      <h3>Engineering (Computer Engineering)</h3>
+      <p><strong>College:</strong> Suryodaya College of Engineering</p>
+      <p>1st Semester: 6.14 CGPA</p>
+      <p>2nd Semester: 6.45 CGPA</p>
+      <p>3rd Semester: 6.67 CGPA</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section class="py-5 bg-light" id="contact">
+    <div class="container text-center">
+        <h2 class="section-title">Contact</h2>
+        <p>
+            <i class="bi bi-envelope"></i> <a href="mailto:vanshikagaikwad28@gmail.com">email me</a> <br>
+            <i class="bi bi-linkedin"></i> <a href="https://www.linkedin.com/in/vanshika-gaikwad-6ab053320">linkdin</a> <br>
+            <i class="bi bi-github"></i> <a href="https://github.com/vanshika5813">github</a>                        
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-3">
+    © 2026 Vanshika | All Rights Reserved
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
